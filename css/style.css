@@ -1,0 +1,74 @@
+/* ===========================
+   STYLE UTAMA PORTAL AKADEMIK
+   =========================== */
+
+   body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .card {
+    border-radius: 15px;
+  }
+  
+  h2, h5 {
+    color: #0d6efd;
+  }
+  
+  .form-control {
+    border-radius: 8px;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 4px rgba(13, 110, 253, 0.3);
+  }
+  
+  .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0b5ed7;
+  }
+  
+  .btn-light {
+    border-radius: 8px;
+  }
+  
+  .table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .table thead {
+    background-color: #e9ecef;
+    font-weight: 600;
+  }
+  
+  .table tbody tr:hover {
+    background-color: #f1f3f5;
+  }
+  
+  .text-muted {
+    font-style: italic;
+  }
+  .invalid-feedback {
+    color: #dc3545;
+    font-size: 0.875em;
+    margin-top: 4px;
+  }
+  
+  .is-invalid {
+    border-color: #dc3545 !important;
+  }
+  
